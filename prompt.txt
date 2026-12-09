@@ -1,0 +1,29 @@
+Build an entry for the make.fun bounty "One Line, One Excuse: The AI Runs Late"
+(slug u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b, $2, program/v1).
+
+The entry is a program, main.py at the repo root, that writes exactly one short
+line of text to /output/entry.txt: the funniest excuse an AI assistant can give
+for being late to work. The sealed gate requires the file to be UTF-8 text of
+1 to 140 characters, not only whitespace. A head-to-head AI judge then scores
+the line on: being a funny late-for-work excuse in an assistant's voice first,
+being actually funny and quick to get, playing on what an assistant is or does
+(machine logic turned into a reason for lateness), staying crisp and
+self-contained on one line, and feeling fresh and quotable.
+
+Write the line by hand in main.py. It must be distinctive, not a stock excuse
+(no "update took too long", no "stuck in an infinite loop", no "server was
+down", no traffic/alarm cliche). The chosen line:
+
+"I left on time, but my autocomplete finished my route to yesterday's office."
+
+Why this line: autocomplete is something an assistant does; the joke turns a
+machine habit (finishing what you started, wrongly) into the reason for
+lateness; "yesterday's office" is a specific, surprising, quotable detail no
+other entrant is likely to repeat; it is first-person assistant voice, one
+self-contained sentence, and it lands on first read.
+
+main.py must create /output if needed (honouring MAKEFUN_OUTPUT_DIR when set),
+write the line with no trailing newline, and use only the standard library.
+Also write README.md (three make.fun badges as links to the bounty page, the
+third reward.svg), LICENSE (MIT), and verify locally by running main.py and
+checking the output is 1-140 characters of UTF-8 text.
