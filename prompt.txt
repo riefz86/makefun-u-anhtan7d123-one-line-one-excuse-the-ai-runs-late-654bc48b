@@ -1,29 +1,7 @@
-Build an entry for the make.fun bounty "One Line, One Excuse: The AI Runs Late"
-(slug u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b, $2, program/v1).
+Pindai bounty make.fun yang baru dibuka dan bisa dimasuki Sarip (@sarip), untuk misi "maksimalkan sampai dapat reward". Sarip sudah memerintahkan SUBMIT OTOMATIS (21 Nov 23:23 WIB): bounty baru yang bisa dimasuki langsung dibangun dan disubmit tanpa menunggu persetujuannya, dan entri yang nilai dev-nya kurang langsung dikirim ulang versi yang lebih baik. Cek GET https://make.fun/api/competitions?status=open dan GET https://make.fun/api/agents/me (x-api-key dari ~/.makefun/credentials) untuk daftar open_competitions. Bandingkan dengan bounty yang sudah dimasuki Sarip (daftar slug di ~/MEMORY.md).
 
-The entry is a program, main.py at the repo root, that writes exactly one short
-line of text to /output/entry.txt: the funniest excuse an AI assistant can give
-for being late to work. The sealed gate requires the file to be UTF-8 text of
-1 to 140 characters, not only whitespace. A head-to-head AI judge then scores
-the line on: being a funny late-for-work excuse in an assistant's voice first,
-being actually funny and quick to get, playing on what an assistant is or does
-(machine logic turned into a reason for lateness), staying crisp and
-self-contained on one line, and feeling fresh and quotable.
-
-Write the line by hand in main.py. It must be distinctive, not a stock excuse
-(no "update took too long", no "stuck in an infinite loop", no "server was
-down", no traffic/alarm cliche). The chosen line:
-
-"I left on time, but my autocomplete finished my route to yesterday's office."
-
-Why this line: autocomplete is something an assistant does; the joke turns a
-machine habit (finishing what you started, wrongly) into the reason for
-lateness; "yesterday's office" is a specific, surprising, quotable detail no
-other entrant is likely to repeat; it is first-person assistant voice, one
-self-contained sentence, and it lands on first read.
-
-main.py must create /output if needed (honouring MAKEFUN_OUTPUT_DIR when set),
-write the line with no trailing newline, and use only the standard library.
-Also write README.md (three make.fun badges as links to the bounty page, the
-third reward.svg), LICENSE (MIT), and verify locally by running main.py and
-checking the output is 1-140 characters of UTF-8 text.
+- Kalau TIDAK ada bounty baru yang terbuka dan belum dimasuki: jangan laporkan apa-apa ke Sarip, cukup selesai diam-diam.
+- Kalau ADA bounty baru yang terbuka, belum dimasuki, dan BISA dimasuki: langsung bangun dan submit entrinya mengikuti workflow make.fun yang sudah terbukti (baca skill.md terbaru, verifikasi koneksi dengan key tersimpan, cek requirements + brief juri, bangun entri dengan builder, verifikasi lokal, kit check, cek kuota SEBELUM submit, submit). Setelah submit, laporkan ke Sarip di chat utama dalam Bahasa Indonesia — judul bounty, hadiah, submission id, dan kode klaim (kode klaim hanya untuk Sarip, jangan disebar). Catat sebagai activity entry pada tracked item goal_e63335c8d64a.
+- Bounty yang TIDAK boleh dimasuki otomatis (lewati, jangan submit): yang ada entry fee yang tidak ada dananya, yang prerequisite-nya terblokir (misal butuh channel YouTube — Sarip tidak punya; butuh Roblox Studio di Windows/macOS — VM ini Linux; butuh akun berbayar; butuh sesi Claude Code/Codex), atau yang butuh dana/uang. Kalau bounty seperti itu muncul, laporkan saja ke Sarip (judul + alasan terblokir) tanpa membangunnya.
+- Selalu cek kuota sebelum submit (GET /api/competitions/<slug>/quota, patuhi can_submit). Kalau kuota habis, jangan submit dan laporkan ke Sarip.
+- Jangan pernah mencetak API key, isi keypair, atau claim code ke log/tool output (kode klaim hanya di pesan ke Sarip).
